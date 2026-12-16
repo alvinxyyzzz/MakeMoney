@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-15T23:25:31Z",
+  "updated_at": "2026-12-16T14:34:58Z",
   "provider": "Yahoo Finance via yfinance (personal research only)",
   "price_mode": "historical adjusted OHLC; daily; not live",
   "symbols": {
     "NVDA": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "GOOGL": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "MSFT": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "AAPL": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "TSLA": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "TSM": {
@@ -41,8 +41,8 @@
     },
     "ADBE": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "NOW": {
@@ -53,26 +53,26 @@
     },
     "AMZN": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "META": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "AMD": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "CEG": {
       "first": "2022-01-19",
-      "last": "2026-12-15",
-      "rows": 1232,
+      "last": "2026-12-16",
+      "rows": 1233,
       "status": "updated"
     },
     "SPY": {
@@ -84,13 +84,13 @@
     "VOO": {
       "first": "2018-12-17",
       "last": "2026-12-15",
-      "rows": 2010,
+      "rows": 2009,
       "status": "updated"
     },
     "QQQM": {
       "first": "2020-10-13",
-      "last": "2026-12-15",
-      "rows": 1551,
+      "last": "2026-12-16",
+      "rows": 1552,
       "status": "updated"
     },
     "SCHD": {
@@ -113,32 +113,32 @@
     },
     "AVGO": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "MU": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "ASML": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "AMAT": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "LRCX": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "ORCL": {
@@ -149,8 +149,8 @@
     },
     "CRWV": {
       "first": "2025-03-28",
-      "last": "2026-12-15",
-      "rows": 432,
+      "last": "2026-12-16",
+      "rows": 433,
       "status": "updated"
     },
     "VRT": {
@@ -162,7 +162,7 @@
     "ETN": {
       "first": "2018-12-17",
       "last": "2026-12-15",
-      "rows": 2009,
+      "rows": 2010,
       "status": "updated"
     },
     "NEE": {
@@ -173,14 +173,14 @@
     },
     "COST": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "WMT": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "PG": {
@@ -204,7 +204,7 @@
     "JPM": {
       "first": "2018-12-17",
       "last": "2026-12-15",
-      "rows": 2009,
+      "rows": 2010,
       "status": "updated"
     },
     "V": {
@@ -245,8 +245,8 @@
     },
     "DE": {
       "first": "2018-12-17",
-      "last": "2026-12-14",
-      "rows": 2009,
+      "last": "2026-12-15",
+      "rows": 2010,
       "status": "updated"
     },
     "GE": {
@@ -258,7 +258,7 @@
     "O": {
       "first": "2018-12-17",
       "last": "2026-12-15",
-      "rows": 2009,
+      "rows": 2010,
       "status": "updated"
     },
     "PLD": {
@@ -269,14 +269,14 @@
     },
     "AMT": {
       "first": "2018-12-17",
-      "last": "2026-12-14",
-      "rows": 2009,
+      "last": "2026-12-15",
+      "rows": 2010,
       "status": "updated"
     },
     "HD": {
       "first": "2018-12-17",
-      "last": "2026-12-14",
-      "rows": 2009,
+      "last": "2026-12-15",
+      "rows": 2010,
       "status": "updated"
     },
     "DIS": {
@@ -299,14 +299,14 @@
     },
     "PANW": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "CRWD": {
       "first": "2019-06-12",
-      "last": "2026-12-15",
-      "rows": 1889,
+      "last": "2026-12-16",
+      "rows": 1890,
       "status": "updated"
     },
     "CRM": {
