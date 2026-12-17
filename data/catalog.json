@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:34:58Z",
+  "updated_at": "2026-12-17T10:03:26Z",
   "provider": "Yahoo Finance via yfinance (personal research only)",
   "price_mode": "historical adjusted OHLC; daily; not live",
   "symbols": {
@@ -35,8 +35,8 @@
     },
     "TSM": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "ADBE": {
@@ -47,8 +47,8 @@
     },
     "NOW": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "AMZN": {
@@ -77,14 +77,14 @@
     },
     "SPY": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "VOO": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2009,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "QQQM": {
@@ -95,20 +95,20 @@
     },
     "SCHD": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "RSP": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "IJR": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "AVGO": {
@@ -143,8 +143,8 @@
     },
     "ORCL": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "CRWV": {
@@ -155,20 +155,20 @@
     },
     "VRT": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "ETN": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "NEE": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "COST": {
@@ -185,116 +185,116 @@
     },
     "PG": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "KO": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "MCD": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "JPM": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "V": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "MA": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "UNH": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
+      "last": "2026-12-16",
       "rows": 2010,
       "status": "updated"
     },
     "LLY": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "JNJ": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "CAT": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "DE": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "GE": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "O": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "PLD": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "AMT": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "HD": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "DIS": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "XOM": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "CVX": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "PANW": {
@@ -311,14 +311,14 @@
     },
     "CRM": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     },
     "GLD": {
       "first": "2018-12-17",
-      "last": "2026-12-15",
-      "rows": 2010,
+      "last": "2026-12-16",
+      "rows": 2011,
       "status": "updated"
     }
   },
