@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:46:55Z",
+  "updated_at": "2026-12-26T10:17:03Z",
   "provider": "Yahoo Finance via yfinance (personal research only)",
   "price_mode": "historical adjusted OHLC; daily; not live",
   "symbols": {
@@ -36,7 +36,7 @@
     "TSM": {
       "first": "2018-12-26",
       "last": "2026-12-24",
-      "rows": 2010,
+      "rows": 2011,
       "status": "updated"
     },
     "ADBE": {
@@ -96,7 +96,7 @@
     "SCHD": {
       "first": "2018-12-26",
       "last": "2026-12-24",
-      "rows": 2011,
+      "rows": 2010,
       "status": "updated"
     },
     "RSP": {
@@ -162,7 +162,7 @@
     "ETN": {
       "first": "2018-12-26",
       "last": "2026-12-24",
-      "rows": 2010,
+      "rows": 2011,
       "status": "updated"
     },
     "NEE": {
