@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:24:29Z",
+  "updated_at": "2027-01-02T10:35:33Z",
   "provider": "Yahoo Finance via yfinance (personal research only)",
   "price_mode": "historical adjusted OHLC; daily; not live",
   "symbols": {
@@ -84,7 +84,7 @@
     "VOO": {
       "first": "2019-01-02",
       "last": "2026-12-31",
-      "rows": 2010,
+      "rows": 2011,
       "status": "updated"
     },
     "QQQM": {
@@ -96,7 +96,7 @@
     "SCHD": {
       "first": "2019-01-02",
       "last": "2026-12-31",
-      "rows": 2010,
+      "rows": 2009,
       "status": "updated"
     },
     "RSP": {
@@ -222,7 +222,7 @@
     "UNH": {
       "first": "2019-01-02",
       "last": "2026-12-31",
-      "rows": 2011,
+      "rows": 2010,
       "status": "updated"
     },
     "LLY": {
